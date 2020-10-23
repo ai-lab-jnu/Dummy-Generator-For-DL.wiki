@@ -1,5 +1,5 @@
 
-# - Deep-Learning Dummy Data File Generator by csv File
+# Deep-Learning Dummy Data File Generator by csv File
 
 ---
 
